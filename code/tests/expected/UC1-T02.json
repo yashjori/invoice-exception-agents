@@ -1,0 +1,19 @@
+{
+  "case_id": "UC1-T02",
+  "decision": "escalate",
+  "reason_code": [
+    "VENDOR_BLOCKED"
+  ],
+  "amount": {
+    "value": 947423.99,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "PO-7088",
+    "INV-20351-L5"
+  ],
+  "needs_human": true,
+  "other_reasons": [
+    "PRICE_VARIANCE"
+  ]
+}

@@ -1,0 +1,10 @@
+{"invoice_id": "INV-21834", "status": "pay", "reason": "CLEAN_MATCH", "time": "2026-12-14T08:10:36+00:00"}
+{"invoice_id": "INV-20041", "status": "hold", "reason": "QTY_SHORT", "time": "2026-12-14T08:10:37+00:00"}
+{"invoice_id": "INV-26894", "status": "hold", "reason": "GST_MISMATCH", "time": "2026-12-14T08:10:43+00:00"}
+{"invoice_id": "INV-24074", "status": "pay", "reason": "CLEAN_MATCH", "time": "2026-12-14T08:10:43+00:00"}
+{"invoice_id": "INV-27967", "status": "hold", "reason": "MISSING_GRN", "time": "2026-12-14T08:10:55+00:00"}
+{"invoice_id": "INV-28126", "status": "escalate", "reason": "DUPLICATE", "time": "2026-12-14T08:10:55+00:00"}
+{"invoice_id": "INV-20351", "status": "escalate", "reason": "VENDOR_BLOCKED", "time": "2026-12-14T08:10:55+00:00"}
+{"invoice_id": "INV-23280", "status": "escalate", "reason": "BANK_CHANGE_RISK", "time": "2026-12-14T08:10:55+00:00"}
+{"invoice_id": "INV-28432", "status": "hold", "reason": "PRICE_VARIANCE", "time": "2026-12-14T08:11:07+00:00"}
+{"invoice_id": "INV-27310", "status": "pay", "reason": "CLEAN_MATCH", "time": "2026-12-14T08:11:07+00:00"}

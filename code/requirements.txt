@@ -1,0 +1,8 @@
+# Every package the code imports, pinned to an exact version. Python 3.12 is the target.
+# (Built and tested here on Python 3.13, because 3.12 was not installed on this machine.)
+langgraph==1.3.3
+langchain-core==1.9.4
+langchain-google-genai==4.6.0
+pydantic==2.14.4
+pytest==9.2.0
+jsonschema==4.26.0
